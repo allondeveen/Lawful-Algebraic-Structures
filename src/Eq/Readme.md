@@ -1,7 +1,7 @@
 Eq
 ===
 
-The Eq algebraic structure is an implementation of the equivalence relation. It's a relation between two data that describes when two values of the same type can be seen as being the same value. The default implementation of Eq is equality, which is technically a equivalence relationship. There are other types of equivalence relationships though.
+The Eq algebraic structure is an implementation of the equivalence relation. It's a relation between two values that describes when two values of the same type can be seen as being the same value. The default implementation of Eq is equality, which is technically a equivalence relationship. There are other types of equivalence relationships though.
 
 It satisfies three laws: reflexive, symmetric and transitive. We'll go over them first and then we'll see them in action in the code examples.
 
