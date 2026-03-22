@@ -1,0 +1,8 @@
+{
+    "editor.detectIndentation": false,
+    "[purescript]": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": false
+    }
+}
